@@ -6,20 +6,67 @@
 <meta name="robots" content="noindex, nofollow, noarchive">
 <meta name="referrer" content="no-referrer">
 <title>Everett Brothers — Selected Work 2026</title>
-<meta http-equiv="refresh" content="0; url=https://www.canva.com/design/DAHduVx-08k/lFzG3OXAxG8g1Xf7YD9JAg/view">
+<link rel="icon" href="favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700&family=Libre+Franklin:wght@300;400&display=swap" rel="stylesheet">
 <style>
-  html,body{margin:0;height:100%;background:#111110;color:#F7F7F5;font-family:"Libre Franklin",Arial,sans-serif}
-  main{min-height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:24px;box-sizing:border-box}
-  h1{font-family:Archivo,Arial,sans-serif;font-size:clamp(28px,6vw,56px);letter-spacing:.04em;margin:0 0 8px}
-  p{color:#C8BFA8;margin:0 0 24px}
-  a{color:#F7F7F5;border:1px solid #9A9078;padding:12px 22px;text-decoration:none;letter-spacing:.08em;font-size:14px}
+  :root{--marble:#F7F7F5;--ink:#111110;--charcoal:#2B2B2B;--sand:#9A9078;--sand-lt:#C8BFA8;--cream:#E4E2DD}
+  *{box-sizing:border-box}
+  html,body{margin:0;background:var(--ink);color:var(--marble);font-family:"Libre Franklin",Arial,sans-serif}
+  .intro{min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:24px;transition:min-height .5s ease}
+  body.open .intro{min-height:0;padding:28px 16px 18px}
+  .name{font-family:Archivo,Arial,sans-serif;font-weight:700;font-size:clamp(34px,7vw,76px);letter-spacing:.04em;margin:0;line-height:1}
+  body.open .name{font-size:clamp(22px,3vw,30px)}
+  .line{width:56px;height:1px;background:var(--sand);margin:22px auto}
+  body.open .line{display:none}
+  .kicker{font-family:Archivo,Arial,sans-serif;font-weight:500;letter-spacing:.32em;font-size:12px;color:var(--sand-lt);text-transform:uppercase;margin:0 0 34px}
+  body.open .kicker{margin:10px 0 0}
+  .btn{appearance:none;background:transparent;color:var(--marble);border:1px solid var(--sand);padding:15px 30px;font:500 13px/1 Archivo,Arial,sans-serif;letter-spacing:.24em;text-transform:uppercase;cursor:pointer;transition:background .25s,color .25s}
+  .btn:hover,.btn:focus-visible{background:var(--marble);color:var(--ink);outline:none}
+  body.open #openBtn{display:none}
+  .viewer{display:none;width:100%;max-width:1280px;margin:0 auto;padding:0 16px 32px}
+  body.open .viewer{display:block;animation:rise .6s ease both}
+  @keyframes rise{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+  .frame{position:relative;width:100%;padding-top:56.25%;background:var(--charcoal);box-shadow:0 20px 60px rgba(0,0,0,.45)}
+  .frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+  .bar{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:16px;font-size:13px;color:var(--sand-lt)}
+  .bar a{color:var(--sand-lt);text-decoration:none;border-bottom:1px solid var(--sand)}
+  .bar a:hover{color:var(--marble)}
+  .contact{font-size:13px;color:var(--sand-lt);margin-top:28px}
+  .contact a{color:var(--sand-lt)}
+  body.open .contact{display:none}
+  @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style>
 </head>
 <body>
-<main>
-  <h1>EVERETT BROTHERS</h1>
-  <p>Selected Work 2026</p>
-  <a href="https://www.canva.com/design/DAHduVx-08k/lFzG3OXAxG8g1Xf7YD9JAg/view">Open the portfolio</a>
+<header class="intro">
+  <h1 class="name">EVERETT BROTHERS</h1>
+  <div class="line"></div>
+  <p class="kicker">Selected Work 2026</p>
+  <button class="btn" id="openBtn" type="button">Open the portfolio</button>
+  <p class="contact">hello@everett-brothers.com</p>
+</header>
+
+<main class="viewer" id="viewer" aria-label="Portfolio">
+  <div class="frame">
+    <iframe id="deck" title="Everett Brothers — Selected Work 2026" loading="lazy" allowfullscreen allow="fullscreen"></iframe>
+  </div>
+  <div class="bar">
+    <span>Use the arrows to move through the slides · press the corner icon for full screen</span>
+    <a href="mailto:hello@everett-brothers.com?subject=Portfolio">hello@everett-brothers.com</a>
+  </div>
 </main>
+
+<script>
+  // Canva embed link for "Everett Brothers Portfolio 2026" (view only).
+  var DECK = "https://www.canva.com/design/DAHduVx-08k/lFzG3OXAxG8g1Xf7YD9JAg/view?embed";
+  document.getElementById('openBtn').addEventListener('click', function () {
+    var f = document.getElementById('deck');
+    if (!f.src) f.src = DECK;
+    document.body.classList.add('open');
+    document.getElementById('viewer').scrollIntoView({behavior: 'smooth', block: 'start'});
+  });
+</script>
 </body>
 </html>

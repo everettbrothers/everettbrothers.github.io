@@ -55,7 +55,7 @@
         "@id": "https://everett-brothers.com/#person",
         "name": "Everett Brothers",
         "url": "https://everett-brothers.com/",
-        "jobTitle": "Senior Creative Executive",
+        "jobTitle": "Social & Creative Executive",
         "image": "https://everett-brothers.com/speaking-portrait.jpg",
         "sameAs": [
           "https://www.linkedin.com/in/dancelife"
@@ -274,6 +274,9 @@
     }
     main, nav { position: relative; z-index: 2; }
 
+    /* five menu items: switch to the menu button before they crowd the name */
+    @media (max-width: 760px) { .nav-links { display: none; } .hamburger { display: flex; } }
+
     @media (prefers-reduced-motion: reduce) {
       .reveal { opacity: 1 !important; transform: none !important; transition: none; }
       .stats .stat, .stats .stat-num { opacity: 1 !important; transform: none !important; transition: none; }
@@ -335,6 +338,7 @@
       <li><a href="index.html">Home</a></li>
       <li><a href="work.html">Work</a></li>
       <li><a href="speaking.html" class="active">Speaking</a></li>
+      <li><a href="fractional.html">Work With Me</a></li>
       <li><a href="contact.html">Contact</a></li>
     </ul>
     <button class="hamburger" onclick="openMenu()" aria-label="Open menu"><span></span><span></span><span></span></button>
@@ -345,22 +349,23 @@
     <a href="index.html" onclick="closeMenu()">Home</a>
     <a href="work.html" onclick="closeMenu()">Work</a>
     <a href="speaking.html" onclick="closeMenu()">Speaking</a>
+    <a href="fractional.html" onclick="closeMenu()">Work With Me</a>
     <a href="contact.html" onclick="closeMenu()">Contact</a>
   </div>
 
   <main>
 
     <div class="page-header reveal">
-      <p class="page-eyebrow">Keynotes · Workshops · Panels</p>
+      <p class="page-eyebrow">Keynote Speaker · Workshops · Panels</p>
       <h1 class="page-title">3 billion views.<br>Earned, not bought.</h1>
-      <p class="page-lede">Thirteen years giving legacy entertainment brands a second act — a holiday tradition generations old, a premiere unlike anything audiences had seen, a music publication older than television.</p>
+      <p class="page-lede">Everett Brothers speaks on organic social, creators and live entertainment, drawing on thirteen years with brands like the Rockettes, Sphere and Billboard. A holiday tradition generations old. A premiere unlike anything audiences had seen. A music publication older than television.</p>
     </div>
 
     <div class="stats reveal">
       <div class="stat"><div class="stat-num">3B+</div><div class="stat-label">Organic views,<br>across platforms</div></div>
-      <div class="stat"><div class="stat-num">10X</div><div class="stat-label">Social growth,<br>The Rockettes</div></div>
-      <div class="stat"><div class="stat-num">$7M</div><div class="stat-label">Earned media,<br>Influencer campaign for landmark venue</div></div>
-      <div class="stat"><div class="stat-num">#1</div><div class="stat-label">Media brand on X,<br>Billboard</div></div>
+      <div class="stat"><div class="stat-num">10X</div><div class="stat-label">Instagram growth,<br>The Rockettes</div></div>
+      <div class="stat"><div class="stat-num">$7M</div><div class="stat-label">Earned media,<br>Sphere launch</div></div>
+      <div class="stat"><div class="stat-num">#1</div><div class="stat-label">U.S. media outlet for<br>Twitter engagement,<br>Billboard, second half of 2015</div></div>
     </div>
 
     <div class="talks reveal">
@@ -411,7 +416,7 @@
           <div>
             <div class="talk-title">Built to Be Filmed</div>
             <p class="talk-sub">Designing live moments audiences can&rsquo;t help but share</p>
-            <p class="talk-desc">The most valuable camera at any live event is the one in the audience&rsquo;s hand. Drawing on 13 years producing content for shows, venues and live experiences, and a dancer&rsquo;s eye for staging, Everett shows how to design moments people capture and share on their own.</p>
+            <p class="talk-desc">The most valuable camera at any live event is the one in the audience&rsquo;s hand. Drawing on years of producing content for shows, venues and live experiences, and a dancer&rsquo;s eye for staging, Everett shows how to design moments people capture and share on their own.</p>
             <ul class="talk-takeaways">
               <li>Plan the shareable moment into the show, not around it</li>
               <li>Stage for the phone screen as well as the room</li>
@@ -467,7 +472,9 @@
       </div>
     </div>
 
-    <p class="cta-note reveal">Based in New York City and available to travel. For the fastest reply, include your event date, city, audience size, and who is in the seats. Fees vary by format, travel, and organization type — reduced terms for universities, nonprofits, and regional associations.</p>
+    <p class="cta-note reveal">Need more than a talk? <a href="fractional.html" style="color:var(--ink);">See the ways to work together&nbsp;&rarr;</a></p>
+
+    <p class="cta-note reveal" style="border-top:none; padding-top:0; margin-top:16px;">Based in New York City and available to travel. For the fastest reply, include your event date, city, audience size, and who is in the seats. Fees vary by format, travel, and organization type — reduced terms for universities, nonprofits, and regional associations.</p>
 
   </main>
 

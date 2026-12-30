@@ -51,7 +51,7 @@
         "@id": "https://everett-brothers.com/#person",
         "name": "Everett Brothers",
         "url": "https://everett-brothers.com/",
-        "jobTitle": "Senior Creative Executive",
+        "jobTitle": "Social & Creative Executive",
         "sameAs": [
           "https://www.linkedin.com/in/dancelife"
         ],
@@ -71,7 +71,8 @@
         "@type": "Service",
         "name": "Fractional leadership",
         "serviceType": "Fractional social and creative leadership",
-        "description": "Fractional leadership and consulting across creative direction, social and partnerships.",
+        "url": "https://everett-brothers.com/fractional.html",
+        "description": "Part-time, ongoing social and creative leadership across strategy, team and output.",
         "provider": {
           "@id": "https://everett-brothers.com/#person"
         }
@@ -87,9 +88,9 @@
       },
       {
         "@type": "Service",
-        "name": "Content Strategy",
+        "name": "Social Media & Content Strategy",
         "serviceType": "Social media content strategy",
-        "description": "Platform-native strategy built for reach, retention and cultural moments, from brief to publish.",
+        "description": "Organic social strategy built for reach, retention and real cultural moments, from brief to publish.",
         "provider": {
           "@id": "https://everett-brothers.com/#person"
         }
@@ -117,6 +118,15 @@
         "name": "AI-Augmented Production",
         "serviceType": "AI-augmented content production",
         "description": "AI used in ideation and production workflows, in service of human-led strategy and brand voice.",
+        "provider": {
+          "@id": "https://everett-brothers.com/#person"
+        }
+      },
+      {
+        "@type": "Service",
+        "name": "Team & Executive Support",
+        "serviceType": "Creative team leadership and executive content support",
+        "description": "Leading creative teams day to day, and helping senior leaders show up with something worth saying.",
         "provider": {
           "@id": "https://everett-brothers.com/#person"
         }
@@ -193,7 +203,6 @@
     .capabilities { margin-bottom: 80px; }
     .cap-grid { display: grid; grid-template-columns: 1fr 1fr; border-left: 0.5px solid var(--hairline); border-top: 0.5px solid var(--hairline); }
     .cap-item { padding: 28px; border-right: 0.5px solid var(--hairline); border-bottom: 0.5px solid var(--hairline); }
-    .cap-wide { grid-column: 1 / -1; }
     .cap-num { font-family: var(--body); font-size: 9px; font-weight: 300; letter-spacing: 0.2em; color: rgba(17,17,16,0.28); margin-bottom: 14px; }
     .cap-name { font-family: var(--display); font-size: 15px; font-weight: 500; letter-spacing: 0.02em; color: var(--ink); margin-bottom: 10px; }
     .cap-desc { font-family: var(--body); font-size: 12px; font-weight: 300; line-height: 1.75; color: var(--mid); }
@@ -283,6 +292,9 @@
     /* ── CUSTOM TRAILING CURSOR (desktop only) ── */
     
 
+    /* five menu items: switch to the menu button before they crowd the name */
+    @media (max-width: 760px) { .nav-links { display: none; } .hamburger { display: flex; } }
+
     @media (prefers-reduced-motion: reduce) {
       .reveal { opacity: 1 !important; transform: none !important; transition: none; }
       .stats .stat, .stats .stat-num { opacity: 1 !important; transform: none !important; transition: none; }
@@ -337,6 +349,7 @@
       <li><a href="index.html">Home</a></li>
       <li><a href="work.html" class="active">Work</a></li>
       <li><a href="speaking.html">Speaking</a></li>
+      <li><a href="fractional.html">Work With Me</a></li>
       <li><a href="contact.html">Contact</a></li>
     </ul>
     <button class="hamburger" onclick="openMenu()" aria-label="Open menu"><span></span><span></span><span></span></button>
@@ -347,6 +360,7 @@
     <a href="index.html" onclick="closeMenu()">Home</a>
     <a href="work.html" onclick="closeMenu()">Work</a>
     <a href="speaking.html" onclick="closeMenu()">Speaking</a>
+    <a href="fractional.html" onclick="closeMenu()">Work With Me</a>
     <a href="contact.html" onclick="closeMenu()">Contact</a>
   </div>
 
@@ -355,14 +369,14 @@
     <div class="page-header reveal">
       <p class="page-eyebrow">Creative Direction · Social · Partnerships</p>
       <h1 class="page-title">Content that<br>moves culture.</h1>
-      <p class="page-lede">Thirteen years leading social and digital for global entertainment brands — billions of organic views, viral franchises, and the partnerships and revenue to match.</p>
+      <p class="page-lede">Thirteen years leading organic social, content and brand partnerships for global entertainment brands. Billions of views, viral franchises, and the revenue to match.</p>
     </div>
 
     <div class="stats reveal">
       <div class="stat"><div class="stat-num">3B+</div><div class="stat-label">Organic views,<br>across platforms</div></div>
-      <div class="stat"><div class="stat-num">10X</div><div class="stat-label">Social growth,<br>The Rockettes</div></div>
+      <div class="stat"><div class="stat-num">10X</div><div class="stat-label">Instagram growth,<br>The Rockettes</div></div>
       <div class="stat"><div class="stat-num">$7M</div><div class="stat-label">Earned media,<br>Sphere launch</div></div>
-      <div class="stat"><div class="stat-num">#1</div><div class="stat-label">Media brand on X,<br>Billboard</div></div>
+      <div class="stat"><div class="stat-num">#1</div><div class="stat-label">U.S. media outlet for<br>Twitter engagement,<br>Billboard, second half of 2015</div></div>
     </div>
 
     <div class="engagements reveal">
@@ -370,8 +384,16 @@
 
       <div class="eng-row">
         <div>
+          <div class="eng-title">The SoHo Sessions &amp; SUMMIT One Vanderbilt</div>
+          <div class="eng-role">Creative Director &amp; Consultant, 2025 to present. Produced live performance content for The SoHo Sessions, with an artist-collaboration strategy that drove viral growth around Keith Richards and Olivia Dean. Led content strategy for SUMMIT One Vanderbilt.</div>
+        </div>
+        <div class="eng-metric">Independent<br>2025&ndash;Present</div>
+      </div>
+
+      <div class="eng-row">
+        <div>
           <div class="eng-title">The Rockettes — Rebrand</div>
-          <div class="eng-role">Head of Social &amp; Senior Director, Digital Content at MSG Entertainment. Repositioned a 100-year-old icon as a culturally relevant, year-round dance company — including the viral "Dance Telephone" series and the Mariah Carey + Rockettes collaboration. Shorty Award winner, Best Use of Instagram Live (2021), for the pandemic-era live dance and fitness class series that kept the brand connected to fans through a global shutdown.</div>
+          <div class="eng-role">Head of Social &amp; Senior Director, Digital Content at MSG Entertainment, 2019&ndash;2025. Took a 100-year-old holiday tradition and made it a year-round cultural brand, with 10X growth on Instagram. Across social overall, audiences grew 200% a year for five straight years. &ldquo;Dance Telephone&rdquo; passed 100M views and became a global TikTok trend. Produced the first Mariah Carey + Rockettes collaboration. When live shows stopped, a live dance and fitness class series kept fans close, won the Shorty Award for Best Use of Instagram Live (2021), and was covered by NBC, ABC, CBS, People and Rolling Stone.</div>
         </div>
         <div class="eng-metric">1B+ Views<br>3M+ New Fans</div>
       </div>
@@ -379,7 +401,7 @@
       <div class="eng-row">
         <div>
           <div class="eng-title">Sphere — <em>The Wizard of Oz</em> Launch</div>
-          <div class="eng-role">Led end-to-end influencer strategy for the global flagship launch. 40+ creators across a three-month phased rollout in NYC, LA, and Las Vegas, with integrated stunt moments and premiere access.</div>
+          <div class="eng-role">Led creator and influencer strategy for the flagship launch, end to end. Directed 40+ creators across a three-month rollout in New York, Los Angeles and Las Vegas, with stunt moments and premiere access built in.</div>
         </div>
         <div class="eng-metric">$7M<br>Earned Media</div>
       </div>
@@ -387,7 +409,7 @@
       <div class="eng-row">
         <div>
           <div class="eng-title">Billboard — Social Video Division</div>
-          <div class="eng-role">Senior Content Strategist. Built the brand's social video division from the ground up with talent-driven content, reaching #1 media brand on Twitter — surpassing the NFL.</div>
+          <div class="eng-role">Senior Content Strategist, 2015&ndash;2017. Built the social video division from the ground up with talent-led content featuring Madonna and Lady Gaga. In that time, Shareablee named Billboard the No. 1 U.S. media outlet for Twitter engagement for the second half of 2015, ahead of Bleacher Report, BuzzFeed and The New York Times.</div>
         </div>
         <div class="eng-metric">1B+ Annual<br>Views</div>
       </div>
@@ -395,9 +417,9 @@
       <div class="eng-row">
         <div>
           <div class="eng-title">Brand Partnerships &amp; Revenue</div>
-          <div class="eng-role">Co-developed and helped close a $500K social-first partnership with a global beauty retailer, and drove multi-million-dollar partnership revenue through social-led campaigns across paid, organic, and experiential.</div>
+          <div class="eng-role">Co-developed and helped close a major social-first partnership with a global beauty retailer. Generated multi-million-dollar partnership value through campaigns with SKIMS, Delta, QVC, Lululemon and LIFEWTR.</div>
         </div>
-        <div class="eng-metric">$500K Deal<br>Multi-M Revenue</div>
+        <div class="eng-metric">Multi-M<br>Partnership Revenue</div>
       </div>
 
     </div>
@@ -426,21 +448,22 @@
       <p class="section-label">Capabilities</p>
       <div class="cap-grid">
         <div class="cap-item"><div class="cap-num">01</div><div class="cap-name">Creative Direction</div><div class="cap-desc">Visual identity and art direction with a point of view that travels across every platform and format.</div></div>
-        <div class="cap-item"><div class="cap-num">02</div><div class="cap-name">Content Strategy</div><div class="cap-desc">Platform-native thinking built for reach, retention, and real cultural moments — from brief to publish.</div></div>
+        <div class="cap-item"><div class="cap-num">02</div><div class="cap-name">Social Media &amp; Content Strategy</div><div class="cap-desc">Organic social strategy built for reach, retention and real cultural moments, from brief to publish.</div></div>
         <div class="cap-item"><div class="cap-num">03</div><div class="cap-name">Influencer &amp; Creator Marketing</div><div class="cap-desc">Repeatable creator programs that turn cultural moments into distribution, amplification, and revenue.</div></div>
         <div class="cap-item"><div class="cap-num">04</div><div class="cap-name">Brand Partnerships</div><div class="cap-desc">Social-first partnerships developed, structured, and closed alongside internal sales and external agencies.</div></div>
-        <div class="cap-item cap-wide"><div class="cap-num">05</div><div class="cap-name">AI-Augmented Production</div><div class="cap-desc">AI woven into ideation and production workflows to move faster and test more — always in service of human-led strategy and brand voice.</div></div>
+        <div class="cap-item"><div class="cap-num">05</div><div class="cap-name">AI-Augmented Production</div><div class="cap-desc">AI woven into ideation and production workflows to move faster and test more — always in service of human-led strategy and brand voice.</div></div>
+        <div class="cap-item"><div class="cap-num">06</div><div class="cap-name">Team &amp; Executive Support</div><div class="cap-desc">Leading creative teams day to day, and helping senior leaders show up with something worth saying.</div></div>
       </div>
     </div>
 
     <div class="cta-block reveal">
       <div>
         <p class="cta-text">Let's talk about<br>what you're building.</p>
-        <p class="cta-avail">Available for fractional leadership, consulting and speaking.</p>
+        <p class="cta-avail">Open to senior roles, agency work, projects, fractional leadership and speaking.</p>
       </div>
       <div class="cta-links">
+        <a href="fractional.html" class="cta-link">Work with me ↗</a>
         <a href="speaking.html" class="cta-link">Speaking ↗</a>
-        <a href="contact.html" class="cta-link">Get in touch ↗</a>
         <a href="mailto:hello@everett-brothers.com?subject=Portfolio%20request" class="cta-link">Request the portfolio ↗</a>
       </div>
     </div>

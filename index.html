@@ -8,13 +8,13 @@
   <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png" />
   <link rel="manifest" href="site.webmanifest" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Fractional Social &amp; Creative Executive | Everett Brothers</title>
+  <title>Social &amp; Creative Executive, Full-Time or Fractional | Everett Brothers</title>
   <link rel="canonical" href="https://everett-brothers.com/" />
-  <meta name="description" content="Everett Brothers is a New York creative executive with 3B+ organic views for entertainment brands. Available for fractional leadership, consulting and speaking." />
+  <meta name="description" content="New York social and creative executive with 3B+ organic views for Billboard, Sphere and the Rockettes. Open to senior roles, agency and fractional work." />
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="Everett Brothers" />
-  <meta property="og:title" content="Fractional Social &amp; Creative Executive | Everett Brothers" />
-  <meta property="og:description" content="Everett Brothers is a New York creative executive with 3B+ organic views for entertainment brands. Available for fractional leadership, consulting and speaking." />
+  <meta property="og:title" content="Social &amp; Creative Executive, Full-Time or Fractional | Everett Brothers" />
+  <meta property="og:description" content="New York social and creative executive with 3B+ organic views for Billboard, Sphere and the Rockettes. Open to senior roles, agency and fractional work." />
   <meta property="og:url" content="https://everett-brothers.com/" />
   <meta property="og:image" content="https://everett-brothers.com/og-image.png" />
   <meta property="og:image:width" content="1200" />
@@ -38,7 +38,7 @@
         "@type": "WebPage",
         "@id": "https://everett-brothers.com/#webpage",
         "url": "https://everett-brothers.com/",
-        "name": "Fractional Social & Creative Executive | Everett Brothers",
+        "name": "Social & Creative Executive, Full-Time or Fractional | Everett Brothers",
         "isPartOf": {
           "@id": "https://everett-brothers.com/#website"
         },
@@ -51,8 +51,8 @@
         "@id": "https://everett-brothers.com/#person",
         "name": "Everett Brothers",
         "url": "https://everett-brothers.com/",
-        "jobTitle": "Senior Creative Executive",
-        "description": "Creative executive in New York City with 3B+ organic views across thirteen years leading social for entertainment brands. Available for fractional leadership, consulting and speaking.",
+        "jobTitle": "Social & Creative Executive",
+        "description": "Social and creative executive in New York City with 3B+ organic views across music, live entertainment and global brands. Open to senior roles, agency work, projects and fractional leadership.",
         "address": {
           "@type": "PostalAddress",
           "addressLocality": "New York",
@@ -288,9 +288,33 @@
     .hero-cred { animation: fadeUp 1s ease 1.1s both; }
     .hero-cta  { animation: fadeUp 1s ease 1.3s both; }
 
+    /* five menu items: switch to the menu button before they crowd the name */
+    @media (max-width: 760px) { .nav-links { display: none; } .hamburger { display: flex; } }
+
     @media (prefers-reduced-motion: reduce) {
       nav, .hero, .hero-name, .hero-cred, .hero-cta { animation: none; }
     }
+    /* Role line and second button */
+    .hero-role { font-family: var(--body); font-size: 12px; font-weight: 400; letter-spacing: 0.06em; line-height: 1.6; color: var(--white); margin: 0 0 2px; }
+    @media (max-width: 599px) {
+      .hero-name { font-size: min(26px, 6.6vw); }
+      /* video ends above the text so captions stay clear */
+      .video-wrap { bottom: 10%; align-items: flex-start; }
+      .video-wrap video { object-fit: contain; object-position: top; }
+      .video-overlay { background: linear-gradient(to bottom, rgba(17,17,16,0.50) 0%, rgba(17,17,16,0.08) 30%, rgba(17,17,16,0.08) 67%, rgba(17,17,16,0.86) 75%, rgba(17,17,16,1) 90%); }
+    }
+    .hero-name { margin-bottom: 8px; }
+    .hero-cred { max-width: 320px; margin-bottom: 11px; }
+    .hero-ctas { display: flex; gap: 10px; pointer-events: auto; animation: fadeUp 1s ease 1.3s both; }
+    .hero-ctas .hero-cta { animation: none; padding: 13px 16px 12px; letter-spacing: 0.2em; white-space: nowrap; }
+    @media (min-width: 900px) {
+      .hero-role { font-size: 16px; margin: 0 0 12px; }
+      .hero-avail { max-width: 460px; }
+      .hero-name { margin-bottom: 22px; }
+      .hero-cred { max-width: 380px; margin-bottom: 14px; }
+      .hero-ctas .hero-cta { padding: 13px 28px 12px; }
+    }
+    @media (prefers-reduced-motion: reduce) { .hero-ctas { animation: none; } }
   </style>
 
 
@@ -330,6 +354,7 @@
       <li><a href="index.html" class="active">Home</a></li>
       <li><a href="work.html">Work</a></li>
       <li><a href="speaking.html">Speaking</a></li>
+      <li><a href="fractional.html">Work With Me</a></li>
       <li><a href="contact.html">Contact</a></li>
     </ul>
     <button class="hamburger" onclick="openMenu()" aria-label="Open menu"><span></span><span></span><span></span></button>
@@ -340,6 +365,7 @@
     <a href="index.html" onclick="closeMenu()">Home</a>
     <a href="work.html" onclick="closeMenu()">Work</a>
     <a href="speaking.html" onclick="closeMenu()">Speaking</a>
+    <a href="fractional.html" onclick="closeMenu()">Work With Me</a>
     <a href="contact.html" onclick="closeMenu()">Contact</a>
   </div>
 
@@ -347,9 +373,13 @@
     <p class="hero-location">New York City</p>
     <h1 class="hero-name">Everett Brothers</h1>
     <div class="hero-rule"></div>
-    <p class="hero-cred"><strong>3B+ organic views</strong> across thirteen years leading social for the world&rsquo;s biggest entertainment brands.</p>
-    <p class="hero-avail">Available for fractional leadership, consulting and speaking.</p>
-    <a href="work.html" class="hero-cta">See the work&nbsp;&nbsp;&rarr;</a>
+    <p class="hero-role">Social &amp; Creative Executive</p>
+    <p class="hero-cred"><strong>3B+ organic views</strong> across music, live entertainment and global brands.</p>
+    <p class="hero-avail">Open to senior roles, agency work, projects and fractional leadership.</p>
+    <div class="hero-ctas">
+      <a href="work.html" class="hero-cta">See the work</a>
+      <a href="fractional.html" class="hero-cta">Work with me</a>
+    </div>
   </div>
 <script>
     function openMenu()  { document.getElementById('mobileMenu').classList.add('open');    document.body.style.overflow='hidden'; }
